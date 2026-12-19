@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Reel Deal - Book Now</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Reel Deal</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="showtimes.html">Showtimes</a>
+      <a href="booking.html">Book Now</a>
+    </nav>
+  </header>
+
+  <div class="content">
+    <h2>Book Your Tickets</h2>
+    <form>
+      <h3>1. Choose a movie</h3>
+      <div id="movieButtons"></div>
+      <p id="chosenMovie">No movie selected yet.</p>
+
+      <h3>2. Choose a showtime</h3>
+      <div id="timeButtons"></div>
+      <p id="chosenTime">Pick a movie first.</p>
+
+      <h3>3. Your details</h3>
+      <label for="name">Your Name:</label><br>
+      <input type="text" id="name" placeholder="Enter your name" required><br><br>
+
+      <label for="email">Your Email:</label><br>
+      <input type="email" id="email" placeholder="you@example.com" required><br><br>
+
+      <label for="date">Date:</label><br>
+      <input type="date" id="date" required><br><br>
+
+      <label for="tickets">Number of tickets (1-10):</label><br>
+      <input type="number" id="tickets" min="1" max="10" value="1"><br><br>
+
+      <button type="button" id="bookBtn">Confirm Booking</button>
+    </form>
+
+    <p id="message"></p>
+    <p id="counter">Bookings made: 0</p>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Reel Deal. A university web lab project.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
