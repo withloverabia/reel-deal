@@ -17,3 +17,4 @@ HTML, CSS and JavaScript
 
 ## How to run
 Download the files and open index.html in a browser.
+Test and have fun.
